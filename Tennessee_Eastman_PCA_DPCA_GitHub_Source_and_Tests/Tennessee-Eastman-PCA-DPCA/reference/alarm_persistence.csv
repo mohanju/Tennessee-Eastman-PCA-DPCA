@@ -1,0 +1,13 @@
+fault,model,single_point_delay_min,first_three_consecutive_start_min,third_point_confirmation_min
+1,PCA,6,6,12
+1,DPCA,3,3,9
+4,PCA,3,3,9
+4,DPCA,0,0,6
+6,PCA,0,0,6
+6,DPCA,0,0,6
+11,PCA,0,15,21
+11,DPCA,15,15,21
+13,PCA,108,108,114
+13,DPCA,3,114,120
+15,PCA,24,279,285
+15,DPCA,63,1707,1713
